@@ -1,0 +1,13 @@
+{
+  "name": "zeroichiba-workshop",
+  "private": true,
+  "scripts": {
+    "site": "rm -rf .site && git clone -q --depth 1 https://github.com/SuperZero1288/superzero1288.github.io.git .site && rm -rf .site/Zeroichiba-Workshop && ln -s .. .site/Zeroichiba-Workshop",
+    "pretest": "npm run site",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.13.0",
+    "@playwright/test": "1.64.0"
+  }
+}
